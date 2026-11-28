@@ -1,7 +1,7 @@
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/coyotegrey/token-action-hud-invincible?style=for-the-badge)
 ![Foundry Core Compatible Version](https://img.shields.io/badge/dynamic/json.svg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcoyotegrey%2Ftoken-action-hud-invincible%2Fmaster%2Fmodule.json&label=Foundry%20Min%20Version&query=$.compatibility.minimum&colorB=orange&style=for-the-badge)
 ![Foundry Core Compatible Version](https://img.shields.io/badge/dynamic/json.svg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcoyotegrey%2Ftoken-action-hud-invincible%2Fmaster%2Fmodule.json&label=Foundry%20Verified&query=$.compatibility.verified&colorB=orange&style=for-the-badge)  
-![License](https://img.shields.io/github/license/coyotegrey/token-action-hud-invincible?style=for-the-badge) ![GitHub Releases](https://img.shields.io/github/downloads/coyotegrey/token-action-hud-wng/latest/module.zip?style=for-the-badge)
+![License](https://img.shields.io/github/license/coyotegrey/token-action-hud-invincible?style=for-the-badge) ![GitHub Releases](https://img.shields.io/github/downloads/coyotegrey/token-action-hud-invincible/latest/module.zip?style=for-the-badge)
 ![GitHub All Releases](https://img.shields.io/github/downloads/coyotegrey/token-action-hud-invincible/module.zip?style=for-the-badge&label=Downloads+total)
 
 # Token Action HUD Invincible
