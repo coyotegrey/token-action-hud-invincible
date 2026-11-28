@@ -1,8 +1,8 @@
-![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/coyotegrey/token-action-hud-wng?style=for-the-badge)
-![Foundry Core Compatible Version](https://img.shields.io/badge/dynamic/json.svg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcoyotegrey%2Ftoken-action-hud-wng%2Fmaster%2Fmodule.json&label=Foundry%20Min%20Version&query=$.compatibility.minimum&colorB=orange&style=for-the-badge)
-![Foundry Core Compatible Version](https://img.shields.io/badge/dynamic/json.svg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcoyotegrey%2Ftoken-action-hud-wng%2Fmaster%2Fmodule.json&label=Foundry%20Verified&query=$.compatibility.verified&colorB=orange&style=for-the-badge)  
-![License](https://img.shields.io/github/license/coyotegrey/token-action-hud-wng?style=for-the-badge) ![GitHub Releases](https://img.shields.io/github/downloads/coyotegrey/token-action-hud-wng/latest/module.zip?style=for-the-badge)
-![GitHub All Releases](https://img.shields.io/github/downloads/coyotegrey/token-action-hud-wng/module.zip?style=for-the-badge&label=Downloads+total)
+![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/coyotegrey/token-action-hud-invincible?style=for-the-badge)
+![Foundry Core Compatible Version](https://img.shields.io/badge/dynamic/json.svg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcoyotegrey%2Ftoken-action-hud-invincible%2Fmaster%2Fmodule.json&label=Foundry%20Min%20Version&query=$.compatibility.minimum&colorB=orange&style=for-the-badge)
+![Foundry Core Compatible Version](https://img.shields.io/badge/dynamic/json.svg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcoyotegrey%2Ftoken-action-hud-invincible%2Fmaster%2Fmodule.json&label=Foundry%20Verified&query=$.compatibility.verified&colorB=orange&style=for-the-badge)  
+![License](https://img.shields.io/github/license/coyotegrey/token-action-hud-invincible?style=for-the-badge) ![GitHub Releases](https://img.shields.io/github/downloads/coyotegrey/token-action-hud-wng/latest/module.zip?style=for-the-badge)
+![GitHub All Releases](https://img.shields.io/github/downloads/coyotegrey/token-action-hud-invincible/module.zip?style=for-the-badge&label=Downloads+total)
 
 # Token Action HUD Invincible
 
@@ -11,9 +11,8 @@ A module for using Token Action HUD with the Invincible system.
 ## Features
 
 - Make rolls directly from the HUD instead of opening your character sheet.
-- Display the details for abilities, talents, powers, and gear in chat.
-- Toggle conditions on and off.
-- Equip or unequip gear.
+- Display the details for powers, talents, drawbacks, gear, and critical injuries in chat.
+- Invincible themed style for the HUD that matches the system.
 - Move the HUD and choose to expand the menus up or down.
 - Unlock the HUD to customize layout and groups per user, and actions per actor.
 - Add your own macros, journal entries and roll table compendiums.
@@ -34,10 +33,7 @@ For a guide on using Token Action HUD, go to: [How to Use Token Action HUD](http
 
 ---
 #### Does Right Click do anything?
-Yes, Right Click does one thing currently, depending on what you are clicking:
-* Gear — equips or unequips the gear (if appropriate).
-
-Otherwise, Right Click behaves just like Left Click.
+Right Click behaves just like Left Click.
 
 ## Translations
 
