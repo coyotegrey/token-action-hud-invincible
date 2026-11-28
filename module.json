@@ -1,0 +1,59 @@
+{
+  "id": "token-action-hud-invincible",
+  "title": "Token Action HUD Invincible",
+  "description": "Token Action HUD is a repositionable HUD of actions for a selected token",
+  "authors": [
+    {
+      "name": "coyotegrey",
+      "url": "https://github.com/coyotegrey"
+    }
+  ],
+  "url": "#{URL}#",
+  "license": "LICENSE.txt",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "version": "#{VERSION}#",
+  "compatibility": {
+    "minimum": 14,
+    "verified": "14.371"
+  },
+  "esmodules": [
+    "module/token-action-hud-invincible.mjs"
+  ],
+  "styles": [
+    "styles/tah-invincible-style.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [],
+  "relationships": {
+    "systems": [
+      {
+        "id": "invincible",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.1.0",
+          "verified": "2.1.2"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "token-action-hud-core",
+        "type": "module",
+        "compatibility": {
+          "minimum": "2.1.0",
+          "verified": "2.1.2"
+        }
+      }
+    ]
+  },
+  "manifest": "#{MANIFEST}#",
+  "download": "#{DOWNLOAD}#",
+  "protected": false
+}

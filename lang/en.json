@@ -1,0 +1,9 @@
+{
+  "tokenActionHud": {
+    "invincible": {
+      "powers": "Powers",
+      "talents": "Talents",
+      "drawbacks": "Drawbacks"
+    }
+  }
+}
